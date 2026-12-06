@@ -9,7 +9,7 @@ Provider issue [#5](https://github.com/we-work-in-the-cloud/terraform-provider-n
 - Add a self-contained `examples/policy/` in the sibling Terraform provider repository, with policies and passing/failing mock tests runnable locally through `tfpolicy validate` and `tfpolicy test`.
 - Demonstrate a rule on configured bucket region and a custom `valid_crn(crn, expected_type)` policy-plugin function checking the existing NullCloud CRN convention.
 - Build the custom function as a separate policy-plugin executable in an isolated Go module; do not register a Terraform provider function or modify provider startup.
-- Require Terraform >= 1.16.0 for local testing and document the current HCP Terraform >= 1.17 requirement, exact tested CLI/framework versions, computed-value evaluation, and experimental status.
+- Require Terraform >= 1.16.0 for local testing and document the current HCP Terraform >= 1.17 requirement, exact tested CLI/framework versions, and computed-value evaluation.
 - Publish precompiled policy-plugin ZIP archives and checksums alongside provider assets in the same GitHub release, using the same release version and supported provider platform matrix. Keep plugin assets distinctly named and separate from provider installation archives.
 - Document download/checksum verification, local source builds, tests, and optional HCP deployment requirements, and link the example from the provider README.
 

@@ -52,11 +52,11 @@ The example SHALL include mock policy fixtures asserting both passing and violat
 - **THEN** tests verify all supported types, malformed input, type mismatches, and argument diagnostics
 
 ### Requirement: Compatibility and evaluation limits
-The example SHALL declare Terraform >= 1.16.0 for local testing, document Terraform >= 1.17 for HCP enforcement and tested tool versions, the distinction between policy-plugin and Terraform provider functions, and the experimental framework status. It SHALL explain that computed CRNs can defer enforcement until after apply, and that a post-apply violation does not undo created resources.
+The example SHALL declare Terraform >= 1.16.0 for local testing, document Terraform >= 1.17 for HCP enforcement and tested tool versions, and the distinction between policy-plugin and Terraform provider functions. It SHALL explain that computed CRNs can defer enforcement until after apply, and that a post-apply violation does not undo created resources.
 
 #### Scenario: Read prerequisites and safety limits
 - **WHEN** a developer follows the example README
-- **THEN** the minimum Terraform version, tested tool versions, computed-value timing, and experimental/non-production warning are explicit
+- **THEN** the minimum Terraform version, tested tool versions, and computed-value timing are explicit
 
 ### Requirement: Precompiled release distribution
 The policy plugin SHALL be published as separately named platform-specific ZIP assets alongside the provider in the same GitHub release and at the same version. Each supported provider platform tuple SHALL have a matching plugin archive. Plugin archive digests SHALL be included in the release's signed SHA256SUMS manifest. Existing provider archive names, contents, and registry-compatible checksum/signature naming SHALL remain unchanged.

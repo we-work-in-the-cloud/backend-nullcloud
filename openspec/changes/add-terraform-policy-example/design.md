@@ -69,7 +69,6 @@ Only proposal artifacts are created in this step. The installed OpenSpec 2.0.0 s
 
 ## Risks / Trade-offs
 
-- Experimental framework API/support status → Label the example non-production and record actual tested versions and dependency limitations.
 - Computed CRNs are unavailable during initial planning → Explain deferred evaluation and that a post-apply policy failure does not roll back infrastructure; local mocks verify rule logic, not hosted lifecycle timing.
 - Plugin binary architecture mismatch → Build locally for the host; document HCP linux/amd64 and agent-platform requirements. Do not commit a local macOS binary. Release archives provide matching binaries; hosted rollout still needs that binary in the policy VCS repository and remains unverified here.
 - Separate module excluded from root `go test ./...` → Explicitly run its tests in addition to both repositories' existing checks.

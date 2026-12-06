@@ -16,7 +16,7 @@
 
 - [x] 3.1 Add separate bucket region and CRN `.policy.hcl` files with required provider/version declarations, Terraform >= 1.16.0, and the CRN plugin source; run real `tfpolicy validate` against the available provider schema and verify success.
 - [x] 3.2 Add `.policytest.hcl` fixtures covering allowed/denied regions and valid/invalid/mismatched CRNs; run real `tfpolicy test` and verify expected-violation assertions as well as passing cases all succeed without a running backend or credentials.
-- [x] 3.3 Finish the example README with exercised validation/test commands, recorded versions, independent plan-time versus computed-value policy timing, no automatic post-apply rollback, experimental/non-production warning, and optional HCP binary-platform/VCS requirements; verify commands run as written and distinguish local mock coverage from unverified hosted enforcement.
+- [x] 3.3 Finish the example README with exercised validation/test commands, recorded versions, independent plan-time versus computed-value policy timing, no automatic post-apply rollback, and optional HCP binary-platform/VCS requirements; verify commands run as written and distinguish local mock coverage from unverified hosted enforcement.
 - [x] 3.4 Link the example from provider README and describe the standalone policy-plugin runtime in provider AGENTS.md; verify all new links/paths resolve and generated provider docs and backend API/model files are unchanged.
 
 ## 4. Release distribution
