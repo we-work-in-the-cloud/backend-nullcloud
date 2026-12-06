@@ -1,5 +1,5 @@
 # Build the web UI assets embedded in the backend binary.
-FROM node:22-alpine AS ui
+FROM node:26-alpine AS ui
 WORKDIR /src/internal/ui
 COPY internal/ui/package*.json ./
 RUN npm ci
@@ -7,7 +7,7 @@ COPY internal/ui/ ./
 RUN npm run build
 
 # Compile a static Linux binary for the minimal runtime image.
-FROM golang:1.27.1-alpine AS build
+FROM golang:1.27.4-alpine AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
